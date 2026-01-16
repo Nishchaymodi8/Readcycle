@@ -1,0 +1,36 @@
+﻿
+body {
+}
+
+#b1 {
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.footerlinks {
+    color: #ffffff;
+    text-decoration: none !important;
+}
+
+    .footerlinks:hover {
+        color: #ffd800;
+    }
+
+#footer1 {
+    background: #6AFD14;
+}
+
+#footer2 {
+    background: #45B108;
+}
+
+
+.po {
+    width:90%;
+    padding:20px;
+    background-color:white;
+    border-radius:35px;
+
+}

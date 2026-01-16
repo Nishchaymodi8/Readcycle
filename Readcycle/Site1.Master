@@ -1,0 +1,194 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Readcycle.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>READCYCLE</title>
+    <link rel="icon" type="image/logo.png" href="logo.png">
+    
+    <!-- bootstrap css-->
+    <link href="bootstrap\css\bootstrap.min.css" rel="stylesheet" />
+
+    <!-- datatables css-->
+    <link href="datatables\css\dataTables.dataTables.min.css" rel="stylesheet" />
+
+    <!-- fontawesome css
+    <a href="file:///c:\users\nishchay%20modi\onedrive\desktop\rc%20web\readcycle2\readcycle2\fontawesome\fontawesome\">file:///c:\users\nishchaymodi\onedrive\desktop\rcweb\readcycle2\readcycle2\fontawesome\fontawesome\</a>
+        -->
+
+    <!-- our css-->
+    <link href="ourcss.css" rel="stylesheet" />
+
+    <!-- jquery-->
+    <script src="bootstrap\js\jquery-3.3.1.slim.min.js"></script>
+
+    <!-- popper js-->
+    <script src="bootstrap\js\popper.min.js"></script>
+
+    <!-- bootstrap js-->
+    <script src="bootstrap\js\bootstrap.min.js"></script>
+    <style>
+        .vb {
+            margin-top:7px;
+            margin-right:4px;
+        }
+        .hm {
+            background-color:antiquewhite;
+           // background-image:url(imgs/download.png);
+            
+        }
+
+
+    </style>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="hm">
+    
+        <form id="form2" runat="server">
+        <div id="b1" >
+            <nav class="navbar navbar-expand-lg navbar-light" id="navi">
+                <a class="navbar-brand" href="#">
+                    <img src="imgs/logo.png" width="30" height="30" />
+                    <asp:LinkButton ID="LinkButton5" runat="server" OnClick="LinkButton5_Click" ForeColor="black">READCYCLE</asp:LinkButton>
+                </a>
+                &nbsp
+                &nbsp
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportContent" aria-controls="nvabarSupportContent" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                              <ul class="navbar-nav mr-auto">
+                                <li class="nav-item active" >
+                                  <a class="nav-link " href="homepage.aspx" style="color:black">Home</a>
+                                </li>
+                               
+                                  
+                                </ul>
+
+                                <ul class="navbar-nav">
+                                    <div class="vb">
+                                    <li class="nav-item active">
+    <asp:LinkButton ID="LinkButton9" runat="server" OnClick="LinkButton9_Click" ForeColor="Black">View Books</asp:LinkButton>
+</li></div>
+                                    <li class="nav-item active">
+                                        <asp:LinkButton CssClass="nav-link" ID="LinkButton4" runat="server" OnClick="LinkButton4_Click" ForeColor="Black"> Buy Books</asp:LinkButton>
+                                    </li>
+
+                                    <li class="nav-item active">
+                                        <asp:LinkButton CssClass="nav-link" ID="linkbutton1" runat="server" OnClick="LinkButton1_Click" ForeColor="Black"> User Login</asp:LinkButton>
+                                    </li>
+
+                                    <li class="nav-item active">
+                                        <asp:LinkButton CssClass="nav-link" ID="LinkButton2" runat="server" OnClick="LinkButton2_Click" ForeColor="Black"> Sign Up</asp:LinkButton>
+                                    </li>
+
+                                    <li class="nav-item active">
+                                         <asp:LinkButton CssClass="nav-link" ID="LinkButton3" runat="server" OnClick="LinkButton3_Click" ForeColor="Black"> Logout</asp:LinkButton>
+                                    </li>
+
+                                    <li class="nav-item active">
+                                        <asp:LinkButton CssClass="nav-link" ID="LinkButton7" runat="server" OnClick="LinkButton7_Click" ForeColor="Black"> Hello User</asp:LinkButton>
+                                    </li>
+                                </ul>
+
+        
+                            </div>
+                          
+                        </nav>
+
+           
+        </div>
+        <br /><br /><br />
+        
+
+
+      
+        
+             <div>
+     <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+     </asp:ContentPlaceHolder>
+ </div>
+       
+    
+
+      
+       
+
+        <br />
+       <footer class="footer mt-5 bg-light pt-4">
+    <div class="container">
+        <div class="row text-dark">
+           
+            <div class="col-md-4">
+                <h5 class="fw-bold">READCYCLE <img src="imgs/logo.png" alt=" Logo" height="30"></h5>
+                <p>
+                   we've got you covered !!!
+                </p>
+               
+            </div>
+
+          
+            <div class="col-md-4">
+                <h6 class="fw-bold">Our Links</h6>
+                <ul class="list-unstyled">
+                    
+                    <li> <asp:LinkButton Class="footerlinks" ID="linkButton6"
+                    runat="server" OnClick="linkButton6_Click" ForeColor="Black" >Admin login </asp:LinkButton></li>
+
+               <li> <asp:LinkButton Class="footerlinks" ID="linkButton8"
+                    runat="server" OnClick="linkButton8_Click" ForeColor="Black">Book Inventory </asp:LinkButton></li>
+                
+                <li>   <asp:LinkButton Class="footerlinks" ID="linkButton10"
+                    runat="server" OnClick="linkButton10_Click" ForeColor="Black">Member Management </asp:LinkButton></li>
+              <li>  <asp:LinkButton class="footerlinks" ID="LinkButton11" runat="server" OnClick="LinkButton11_Click" ForeColor="Black">Order Report</asp:LinkButton></li>
+                   <li>
+                       <asp:LinkButton class="footerlinks" ID="LinkButton12" runat="server" ForeColor="Black" OnClick="LinkButton12_Click">Privacy Policy</asp:LinkButton></li>
+                    <li>
+                      
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+     <h6 class="fw-bold">Support</h6>
+     <p>📞 Call: 9313127668</p>
+     <p>📧 Email: <a href="nishchaymodi8gmail.com" class="text-dark">nishchaymodi8gmail.com</a></p>
+    <p>Address: Shivranjani Cross Rd, behind HP petrol pump, Shivranjani, Satellite, Ahmedabad, Gujarat 380015</p>
+ </div>
+           
+        </div>
+
+       
+
+       
+       
+           
+
+            
+        </div>
+
+        <hr>
+
+       <center>
+       
+                <p class="mb-0">&copy; 2025 READCYCLE. All rights reserved.</p>
+          
+   </center>
+</footer>
+
+
+
+
+
+
+   
+       
+    </form>
+</body>
+</html>
